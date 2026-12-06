@@ -1,0 +1,1 @@
+print((lambda f:f"{'🌑🌒🌓🌔🌕🌖🌗🌘'[int(f*8)%8]} {round((1-__import__('math').cos(6.283185307*f))/2*100)}% lit")((__import__('datetime').date.today()-__import__('datetime').date(2000,1,6)).days%29.53058867/29.53058867))
